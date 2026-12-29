@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.bildhintergrund.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ScreenMixin", "TitleScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
